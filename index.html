@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>MiniMarket Store</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<h1>MiniMarket Store</h1>
+<p class="subtitulo">Tu tienda digital de tecnología</p>
+
+<div class="contenedor">
+    
+    <!-- Productos -->
+    <div id="productos" class="productos"></div>
+
+    <!-- Carrito -->
+    <div class="carrito">
+        <h2>Carrito de compras (<span id="contador">0</span>)</h2>
+        <ul id="lista-carrito"></ul>
+
+        <p>Subtotal: $<span id="subtotal">0</span></p>
+        <p>IVA (16%): $<span id="iva">0</span></p>
+        <p>Total: $<span id="total">0</span></p>
+
+        <button id="vaciar-carrito">Vaciar carrito</button>
+    </div>
+</div>
+
+<script src="js/productos.js"></script>
+<script src="js/carrito.js"></script>
+
+</body>
+</html>
